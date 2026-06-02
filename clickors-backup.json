@@ -3,14 +3,1189 @@
   "rules": [
     {
       "category": "custom",
+      "createdAt": "2026-06-01T11:37:39.682Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4wlsy_fiysix",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(50) > td:nth-of-type(7)",
+      "triggerCount": 3
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:37:37.217Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4wjwh_hpxw5o",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(49) > td:nth-of-type(7)",
+      "triggerCount": 3
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:37:34.482Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4whsi_16fwh3c",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(48) > td:nth-of-type(7)",
+      "triggerCount": 3
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:37:31.889Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4wfsh_kyc3s6",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(47) > td:nth-of-type(7)",
+      "triggerCount": 3
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:37:29.426Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4wdw2_1l83lzi",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(46) > td:nth-of-type(7)",
+      "triggerCount": 3
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:37:27.211Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4wc6j_10yhuvn",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(45) > td:nth-of-type(7)",
+      "triggerCount": 3
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:37:24.850Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4wacy_hex094",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(44) > td:nth-of-type(7)",
+      "triggerCount": 3
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:37:22.658Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4w8o2_1kalau0",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(43) > td:nth-of-type(7)",
+      "triggerCount": 3
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:37:20.547Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4w71f_4n1lb",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(42) > td:nth-of-type(7)",
+      "triggerCount": 3
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:37:18.250Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4w59m_94elgo",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(41) > td:nth-of-type(7)",
+      "triggerCount": 3
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:37:15.984Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4w3io_mh65p5",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(40) > td:nth-of-type(7)",
+      "triggerCount": 3
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:37:13.321Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4w1gp_52coxk",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(39) > td:nth-of-type(7)",
+      "triggerCount": 3
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:37:09.729Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4vyox_1cbqi8f",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(38) > td:nth-of-type(7)",
+      "triggerCount": 3
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:37:07.152Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4vwpc_1nlrd4c",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(37) > td:nth-of-type(7)",
+      "triggerCount": 3
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:37:04.515Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4vuo3_1f1ty86",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(36) > td:nth-of-type(7)",
+      "triggerCount": 3
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:37:02.105Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4vst5_1bknye7",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(35) > td:nth-of-type(7)",
+      "triggerCount": 3
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:36:59.682Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4vqxu_1sfj09c",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(34) > td:nth-of-type(7)",
+      "triggerCount": 3
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:36:57.251Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4vp2b_1tljl9",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(33) > td:nth-of-type(7)",
+      "triggerCount": 3
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:35:00.391Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4t6w7_h3af8s",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(32) > td:nth-of-type(8)",
+      "triggerCount": 4
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:34:57.077Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4t4c5_88ezmh",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(32) > td:nth-of-type(7)",
+      "triggerCount": 4
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:34:53.254Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4t1dy_ltfaui",
+      "note": "",
+      "selector": "tr:nth-of-type(32) > td:nth-of-type(8)",
+      "triggerCount": 0
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:34:50.164Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4sz04_1b755qk",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(50) > td:nth-of-type(8)",
+      "triggerCount": 4
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:34:46.180Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4svxg_1wpyrnm",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(49) > td:nth-of-type(8)",
+      "triggerCount": 4
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:34:42.973Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4stgd_1o1f8zt",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(48) > td:nth-of-type(8)",
+      "triggerCount": 4
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:34:39.692Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4sqx8_12brmek",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(47) > td:nth-of-type(8)",
+      "triggerCount": 4
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:34:37.211Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4sp0b_18rr3h1",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(46) > td:nth-of-type(8)",
+      "triggerCount": 4
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:34:34.803Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4sn5f_1bmjx89",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(45) > td:nth-of-type(8)",
+      "triggerCount": 4
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:34:32.291Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4sl7n_1nhozoq",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(44) > td:nth-of-type(8)",
+      "triggerCount": 4
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:34:29.804Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4sjak_1qcla9e",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(43) > td:nth-of-type(8)",
+      "triggerCount": 4
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:34:27.436Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4shgs_jv9fps",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(42) > td:nth-of-type(8)",
+      "triggerCount": 4
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:34:25.211Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4sfqz_1sx1276",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(41) > td:nth-of-type(8)",
+      "triggerCount": 4
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:34:22.884Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4sdyc_ccflev",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(40) > td:nth-of-type(8)",
+      "triggerCount": 4
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:34:19.995Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4sbq3_3yhqhc",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(39) > td:nth-of-type(8)",
+      "triggerCount": 4
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:34:16.507Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4s917_11h3yzt",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(38) > td:nth-of-type(8)",
+      "triggerCount": 4
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:34:14.099Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4s76b_1uk457c",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(37) > td:nth-of-type(8)",
+      "triggerCount": 4
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:34:11.610Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4s596_12ol0d0",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(36) > td:nth-of-type(8)",
+      "triggerCount": 4
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:34:08.668Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4s2zg_1fbzjvh",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(35) > td:nth-of-type(8)",
+      "triggerCount": 4
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:34:05.756Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4s0qk_1vpa9ym",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(34) > td:nth-of-type(8)",
+      "triggerCount": 4
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:34:02.962Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4ryky_3cbviv",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(33) > td:nth-of-type(8)",
+      "triggerCount": 4
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:33:52.933Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4rqud_1jpkoo5",
+      "note": "",
+      "selector": "tr:nth-of-type(32) > td:nth-of-type(8)",
+      "triggerCount": 0
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:33:45.946Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4rlga_iayqop",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(30) > td:nth-of-type(8)",
+      "triggerCount": 4
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:33:42.139Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4riij_1j9a7d4",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(31) > td:nth-of-type(8)",
+      "triggerCount": 4
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:33:39.805Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4rgpp_d0q43h",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(31) > td:nth-of-type(7)",
+      "triggerCount": 4
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:33:37.419Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4revf_jpzcx9",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(29) > td:nth-of-type(8)",
+      "triggerCount": 4
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:33:34.044Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4rc9o_1gax712",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(30) > td:nth-of-type(7)",
+      "triggerCount": 4
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:33:30.999Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4r9x3_138g6lx",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(29) > td:nth-of-type(7)",
+      "triggerCount": 4
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:33:25.411Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4r5lv_1hnvu0p",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(28) > td:nth-of-type(8)",
+      "triggerCount": 4
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:33:21.163Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4r2bv_277tt4",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(28) > td:nth-of-type(7)",
+      "triggerCount": 4
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:33:18.651Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4r0e3_mwywg8",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(27) > td:nth-of-type(8)",
+      "triggerCount": 4
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:33:15.867Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4qy8r_13qrccq",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(27) > td:nth-of-type(7)",
+      "triggerCount": 4
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:33:12.002Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4qv9e_1holz23",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(26) > td:nth-of-type(8)",
+      "triggerCount": 4
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:33:09.348Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4qt7o_nggh6c",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(25) > td:nth-of-type(8)",
+      "triggerCount": 4
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:33:05.972Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4qqlw_r2urcv",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(26) > td:nth-of-type(7)",
+      "triggerCount": 4
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:33:03.154Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4qofm_g0wzdl",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(25) > td:nth-of-type(7)",
+      "triggerCount": 4
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:33:00.730Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4qmka_q0ttfq",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(24) > td:nth-of-type(8)",
+      "triggerCount": 4
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:32:57.689Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4qk7t_1m73jzd",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(24) > td:nth-of-type(7)",
+      "triggerCount": 4
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:32:54.921Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4qi2x_1h5sow3",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(23) > td:nth-of-type(8)",
+      "triggerCount": 4
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:32:52.241Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4qg0h_359r3e",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(23) > td:nth-of-type(7)",
+      "triggerCount": 4
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:32:49.810Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4qe4y_45oqnu",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(22) > td:nth-of-type(8)",
+      "triggerCount": 4
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:32:47.265Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4qc69_97xcid",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(22) > td:nth-of-type(7)",
+      "triggerCount": 4
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:32:44.667Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4qa63_1i9s5w4",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(21) > td:nth-of-type(8)",
+      "triggerCount": 4
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:32:41.337Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4q7ll_1f90t40",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(21) > td:nth-of-type(7)",
+      "triggerCount": 4
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:32:39.010Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4q5sy_4mmnyg",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(20) > td:nth-of-type(8)",
+      "triggerCount": 4
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:32:36.802Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4q43m_1ih5pz8",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(20) > td:nth-of-type(7)",
+      "triggerCount": 4
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:32:32.778Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4q0zt_1ebfvtx",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(19) > td:nth-of-type(8)",
+      "triggerCount": 4
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:32:29.985Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4pyu9_10saxcv",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(19) > td:nth-of-type(7)",
+      "triggerCount": 4
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:32:27.050Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4pwkq_fwjyf",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(18) > td:nth-of-type(8)",
+      "triggerCount": 4
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:32:23.424Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4pts0_1cy6srz",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(18) > td:nth-of-type(7)",
+      "triggerCount": 4
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:32:20.650Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4prmy_uj9p0s",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(17) > td:nth-of-type(8)",
+      "triggerCount": 4
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:32:17.905Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4ppip_1i3bm2v",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(17) > td:nth-of-type(7)",
+      "triggerCount": 4
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:32:13.907Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4pmfn_1ru7xkb",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(16) > td:nth-of-type(8)",
+      "triggerCount": 4
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:32:11.026Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4pk7m_exr198",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(16) > td:nth-of-type(7)",
+      "triggerCount": 4
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:32:08.184Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4pi0o_v5g1e7",
+      "lastTriggeredAt": "2026-06-01T11:38:25.381Z",
+      "note": "",
+      "selector": "tr:nth-of-type(15) > td:nth-of-type(8)",
+      "triggerCount": 5
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:32:05.529Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4pfyx_w7lx2w",
+      "lastTriggeredAt": "2026-06-01T11:38:25.381Z",
+      "note": "",
+      "selector": "tr:nth-of-type(15) > td:nth-of-type(7)",
+      "triggerCount": 5
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:32:02.921Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4pdyh_bdxzxj",
+      "lastTriggeredAt": "2026-06-01T11:38:25.381Z",
+      "note": "",
+      "selector": "tr:nth-of-type(14) > td:nth-of-type(8)",
+      "triggerCount": 5
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:31:59.944Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4pbns_nx3jr5",
+      "lastTriggeredAt": "2026-06-01T11:38:25.381Z",
+      "note": "",
+      "selector": "tr:nth-of-type(14) > td:nth-of-type(7)",
+      "triggerCount": 5
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:31:57.185Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4p9j5_10s062v",
+      "lastTriggeredAt": "2026-06-01T11:38:25.381Z",
+      "note": "",
+      "selector": "tr:nth-of-type(13) > td:nth-of-type(8)",
+      "triggerCount": 5
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:31:54.904Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4p7rs_u5psp9",
+      "lastTriggeredAt": "2026-06-01T11:38:25.381Z",
+      "note": "",
+      "selector": "tr:nth-of-type(13) > td:nth-of-type(7)",
+      "triggerCount": 5
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:31:51.617Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4p58h_gqtqwz",
+      "lastTriggeredAt": "2026-06-01T11:38:25.381Z",
+      "note": "",
+      "selector": "tr:nth-of-type(12) > td:nth-of-type(8)",
+      "triggerCount": 5
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:31:49.040Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4p38w_1x3cpe7",
+      "lastTriggeredAt": "2026-06-01T11:38:25.381Z",
+      "note": "",
+      "selector": "tr:nth-of-type(12) > td:nth-of-type(7)",
+      "triggerCount": 5
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:31:45.986Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4p0w2_4uh0ue",
+      "lastTriggeredAt": "2026-06-01T11:38:25.381Z",
+      "note": "",
+      "selector": "tr:nth-of-type(11) > td:nth-of-type(8)",
+      "triggerCount": 5
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:31:43.151Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4oypb_z6uyo9",
+      "lastTriggeredAt": "2026-06-01T11:38:25.381Z",
+      "note": "",
+      "selector": "tr:nth-of-type(11) > td:nth-of-type(7)",
+      "triggerCount": 5
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:31:40.608Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4owqo_1f2wvbd",
+      "lastTriggeredAt": "2026-06-01T11:38:25.381Z",
+      "note": "",
+      "selector": "tr:nth-of-type(10) > td:nth-of-type(8)",
+      "triggerCount": 5
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:31:38.031Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4our3_8egnuk",
+      "lastTriggeredAt": "2026-06-01T11:38:25.381Z",
+      "note": "",
+      "selector": "tr:nth-of-type(10) > td:nth-of-type(7)",
+      "triggerCount": 5
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:31:34.801Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4os9d_1seh8l9",
+      "lastTriggeredAt": "2026-06-01T11:38:25.381Z",
+      "note": "",
+      "selector": "tr:nth-of-type(9) > td:nth-of-type(8)",
+      "triggerCount": 5
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:31:30.680Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4op2w_113qpi1",
+      "lastTriggeredAt": "2026-06-01T11:38:25.381Z",
+      "note": "",
+      "selector": "tr:nth-of-type(9) > td:nth-of-type(7)",
+      "triggerCount": 5
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:31:26.641Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4olyp_x8lqjp",
+      "lastTriggeredAt": "2026-06-01T11:38:25.381Z",
+      "note": "",
+      "selector": "tr:nth-of-type(8) > td:nth-of-type(8)",
+      "triggerCount": 5
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:31:23.567Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4ojlb_yz537j",
+      "lastTriggeredAt": "2026-06-01T11:38:25.381Z",
+      "note": "",
+      "selector": "tr:nth-of-type(8) > td:nth-of-type(7)",
+      "triggerCount": 5
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:31:21.113Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4ohp5_18xdxe0",
+      "lastTriggeredAt": "2026-06-01T11:38:25.381Z",
+      "note": "",
+      "selector": "tr:nth-of-type(7) > td:nth-of-type(8)",
+      "triggerCount": 5
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:31:18.170Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4offe_yllza2",
+      "lastTriggeredAt": "2026-06-01T11:38:25.381Z",
+      "note": "",
+      "selector": "tr:nth-of-type(7) > td:nth-of-type(7)",
+      "triggerCount": 5
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:31:13.680Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4obyo_n348mz",
+      "lastTriggeredAt": "2026-06-01T11:38:25.381Z",
+      "note": "",
+      "selector": "tr:nth-of-type(6) > td:nth-of-type(8)",
+      "triggerCount": 5
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:31:10.712Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4o9o8_oaf93h",
+      "lastTriggeredAt": "2026-06-01T11:38:25.381Z",
+      "note": "",
+      "selector": "tr:nth-of-type(6) > td:nth-of-type(7)",
+      "triggerCount": 5
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:31:07.233Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4o6zl_wha9sl",
+      "lastTriggeredAt": "2026-06-01T11:38:25.381Z",
+      "note": "",
+      "selector": "tr:nth-of-type(5) > td:nth-of-type(8)",
+      "triggerCount": 5
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:31:04.463Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4o4un_1xljjfo",
+      "lastTriggeredAt": "2026-06-01T11:38:25.381Z",
+      "note": "",
+      "selector": "tr:nth-of-type(5) > td:nth-of-type(7)",
+      "triggerCount": 5
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:31:01.176Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4o2bc_t69col",
+      "lastTriggeredAt": "2026-06-01T11:38:25.381Z",
+      "note": "",
+      "selector": "tr:nth-of-type(4) > td:nth-of-type(8)",
+      "triggerCount": 5
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T11:30:56.441Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpv4nynt_12i4g0x",
+      "lastTriggeredAt": "2026-06-01T11:38:25.381Z",
+      "note": "",
+      "selector": "tr:nth-of-type(4) > td:nth-of-type(7)",
+      "triggerCount": 5
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T06:41:50.963Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpuuc6sz_12z4tic",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(50) > td:nth-of-type(9)",
+      "triggerCount": 5
+    },
+    {
+      "category": "custom",
+      "createdAt": "2026-06-01T06:41:47.411Z",
+      "domain": "vinterior.co",
+      "enabled": true,
+      "global": false,
+      "id": "rule_mpuuc42b_6rt4rq",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
+      "note": "",
+      "selector": "tr:nth-of-type(50) > td:nth-of-type(2)",
+      "triggerCount": 5
+    },
+    {
+      "category": "custom",
       "createdAt": "2026-05-31T18:25:34.504Z",
       "domain": "vinterior.co",
       "enabled": true,
       "global": false,
       "id": "rule_mpu41c14_15bjb3f",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
       "note": "",
       "selector": "tr:nth-of-type(49) > td:nth-of-type(2)",
-      "triggerCount": 0
+      "triggerCount": 6
     },
     {
       "category": "custom",
@@ -19,9 +1194,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu418tf_nxda65",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
       "note": "",
       "selector": "tr:nth-of-type(48) > td:nth-of-type(2)",
-      "triggerCount": 0
+      "triggerCount": 6
     },
     {
       "category": "custom",
@@ -30,9 +1206,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu414jm_16dfnfp",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
       "note": "",
       "selector": "tr:nth-of-type(47) > td:nth-of-type(2)",
-      "triggerCount": 0
+      "triggerCount": 6
     },
     {
       "category": "custom",
@@ -41,9 +1218,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu410r2_1l0fvfx",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
       "note": "",
       "selector": "tr:nth-of-type(46) > td:nth-of-type(2)",
-      "triggerCount": 0
+      "triggerCount": 6
     },
     {
       "category": "custom",
@@ -52,9 +1230,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu40xa2_h4a66c",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
       "note": "",
       "selector": "tr:nth-of-type(45) > td:nth-of-type(2)",
-      "triggerCount": 0
+      "triggerCount": 6
     },
     {
       "category": "custom",
@@ -63,9 +1242,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu40sdw_1e3uu9t",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
       "note": "",
       "selector": "tr:nth-of-type(44) > td:nth-of-type(2)",
-      "triggerCount": 0
+      "triggerCount": 6
     },
     {
       "category": "custom",
@@ -74,9 +1254,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu40nw7_8okva9",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
       "note": "",
       "selector": "tr:nth-of-type(43) > td:nth-of-type(2)",
-      "triggerCount": 0
+      "triggerCount": 6
     },
     {
       "category": "custom",
@@ -85,9 +1266,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu40egc_alvzsh",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
       "note": "",
       "selector": "tr:nth-of-type(42) > td:nth-of-type(2)",
-      "triggerCount": 0
+      "triggerCount": 6
     },
     {
       "category": "custom",
@@ -96,9 +1278,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu40aql_1r0gipr",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
       "note": "",
       "selector": "tr:nth-of-type(41) > td:nth-of-type(2)",
-      "triggerCount": 0
+      "triggerCount": 6
     },
     {
       "category": "custom",
@@ -107,9 +1290,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu4073t_1or3dqs",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
       "note": "",
       "selector": "tr:nth-of-type(40) > td:nth-of-type(2)",
-      "triggerCount": 0
+      "triggerCount": 6
     },
     {
       "category": "custom",
@@ -118,9 +1302,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu402le_16wp6vn",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
       "note": "",
       "selector": "tr:nth-of-type(39) > td:nth-of-type(2)",
-      "triggerCount": 0
+      "triggerCount": 6
     },
     {
       "category": "custom",
@@ -129,9 +1314,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3zzgr_1ay1lao",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
       "note": "",
       "selector": "tr:nth-of-type(38) > td:nth-of-type(2)",
-      "triggerCount": 0
+      "triggerCount": 6
     },
     {
       "category": "custom",
@@ -140,9 +1326,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3zonl_1cj3r9d",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
       "note": "",
       "selector": "tr:nth-of-type(37) > td:nth-of-type(2)",
-      "triggerCount": 0
+      "triggerCount": 6
     },
     {
       "category": "custom",
@@ -151,9 +1338,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3zlhv_1rbeuh1",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
       "note": "",
       "selector": "tr:nth-of-type(36) > td:nth-of-type(2)",
-      "triggerCount": 0
+      "triggerCount": 6
     },
     {
       "category": "custom",
@@ -162,9 +1350,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3zhh7_4glot9",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
       "note": "",
       "selector": "tr:nth-of-type(35) > td:nth-of-type(2)",
-      "triggerCount": 0
+      "triggerCount": 6
     },
     {
       "category": "custom",
@@ -173,9 +1362,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3zdae_29gt8g",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
       "note": "",
       "selector": "tr:nth-of-type(34) > td:nth-of-type(2)",
-      "triggerCount": 0
+      "triggerCount": 6
     },
     {
       "category": "custom",
@@ -184,9 +1374,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3z9w3_bve9cs",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
       "note": "",
       "selector": "tr:nth-of-type(33) > td:nth-of-type(2)",
-      "triggerCount": 0
+      "triggerCount": 6
     },
     {
       "category": "custom",
@@ -195,9 +1386,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3z6do_1d5q1wb",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
       "note": "",
       "selector": "tr:nth-of-type(32) > td:nth-of-type(2)",
-      "triggerCount": 0
+      "triggerCount": 6
     },
     {
       "category": "custom",
@@ -206,9 +1398,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3z2vc_1o2xux8",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
       "note": "",
       "selector": "tr:nth-of-type(31) > td:nth-of-type(2)",
-      "triggerCount": 0
+      "triggerCount": 6
     },
     {
       "category": "custom",
@@ -217,9 +1410,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3yzn5_38kqpa",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
       "note": "",
       "selector": "tr:nth-of-type(30) > td:nth-of-type(2)",
-      "triggerCount": 0
+      "triggerCount": 6
     },
     {
       "category": "custom",
@@ -228,9 +1422,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3yvqf_vc3i9q",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
       "note": "",
       "selector": "tr:nth-of-type(29) > td:nth-of-type(2)",
-      "triggerCount": 0
+      "triggerCount": 6
     },
     {
       "category": "custom",
@@ -239,9 +1434,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3ypzx_md32r6",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
       "note": "",
       "selector": "tr:nth-of-type(28) > td:nth-of-type(2)",
-      "triggerCount": 0
+      "triggerCount": 6
     },
     {
       "category": "custom",
@@ -250,9 +1446,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3ylxk_70yozj",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
       "note": "",
       "selector": "tr:nth-of-type(27) > td:nth-of-type(2)",
-      "triggerCount": 0
+      "triggerCount": 6
     },
     {
       "category": "custom",
@@ -261,9 +1458,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3yira_1q5k405",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
       "note": "",
       "selector": "tr:nth-of-type(26) > td:nth-of-type(2)",
-      "triggerCount": 0
+      "triggerCount": 7
     },
     {
       "category": "custom",
@@ -272,9 +1470,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3y9tv_hbk7qo",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
       "note": "",
       "selector": "tr:nth-of-type(25) > td:nth-of-type(2)",
-      "triggerCount": 0
+      "triggerCount": 7
     },
     {
       "category": "custom",
@@ -283,9 +1482,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3y67q_1hgjhlj",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
       "note": "",
       "selector": "tr:nth-of-type(24) > td:nth-of-type(2)",
-      "triggerCount": 0
+      "triggerCount": 7
     },
     {
       "category": "custom",
@@ -294,9 +1494,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3y31e_1ot57mf",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
       "note": "",
       "selector": "tr:nth-of-type(23) > td:nth-of-type(2)",
-      "triggerCount": 0
+      "triggerCount": 7
     },
     {
       "category": "custom",
@@ -305,9 +1506,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3xx3g_qpw1y1",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
       "note": "",
       "selector": "tr:nth-of-type(22) > td:nth-of-type(2)",
-      "triggerCount": 0
+      "triggerCount": 7
     },
     {
       "category": "custom",
@@ -316,9 +1518,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3xu7i_1wt0aiw",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
       "note": "",
       "selector": "tr:nth-of-type(21) > td:nth-of-type(2)",
-      "triggerCount": 0
+      "triggerCount": 7
     },
     {
       "category": "custom",
@@ -327,9 +1530,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3xr5u_1dpqxzm",
+      "lastTriggeredAt": "2026-06-02T06:54:53.057Z",
       "note": "",
       "selector": "tr:nth-of-type(20) > td:nth-of-type(2)",
-      "triggerCount": 0
+      "triggerCount": 15
     },
     {
       "category": "custom",
@@ -338,9 +1542,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3xo30_165u3gl",
+      "lastTriggeredAt": "2026-06-02T06:54:53.057Z",
       "note": "",
       "selector": "tr:nth-of-type(19) > td:nth-of-type(2)",
-      "triggerCount": 0
+      "triggerCount": 15
     },
     {
       "category": "custom",
@@ -349,9 +1554,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3xl3w_1wxazeq",
+      "lastTriggeredAt": "2026-06-02T06:54:53.057Z",
       "note": "",
       "selector": "tr:nth-of-type(18) > td:nth-of-type(2)",
-      "triggerCount": 0
+      "triggerCount": 15
     },
     {
       "category": "custom",
@@ -360,9 +1566,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3xgzt_2myw14",
+      "lastTriggeredAt": "2026-06-02T06:54:53.057Z",
       "note": "",
       "selector": "tr:nth-of-type(17) > td:nth-of-type(2)",
-      "triggerCount": 0
+      "triggerCount": 15
     },
     {
       "category": "custom",
@@ -371,9 +1578,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3xe2f_1tbhwrp",
+      "lastTriggeredAt": "2026-06-02T06:54:53.057Z",
       "note": "",
       "selector": "tr:nth-of-type(16) > td:nth-of-type(2)",
-      "triggerCount": 0
+      "triggerCount": 15
     },
     {
       "category": "custom",
@@ -382,9 +1590,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3xay9_1pfkmj7",
+      "lastTriggeredAt": "2026-06-02T06:54:53.057Z",
       "note": "",
       "selector": "tr:nth-of-type(15) > td:nth-of-type(2)",
-      "triggerCount": 0
+      "triggerCount": 16
     },
     {
       "category": "custom",
@@ -393,9 +1602,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3x7j2_vexwvn",
+      "lastTriggeredAt": "2026-06-02T06:54:53.057Z",
       "note": "",
       "selector": "tr:nth-of-type(14) > td:nth-of-type(2)",
-      "triggerCount": 0
+      "triggerCount": 16
     },
     {
       "category": "custom",
@@ -404,9 +1614,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3x31q_16oxc90",
+      "lastTriggeredAt": "2026-06-02T06:54:53.057Z",
       "note": "",
       "selector": "tr:nth-of-type(13) > td:nth-of-type(2)",
-      "triggerCount": 0
+      "triggerCount": 16
     },
     {
       "category": "custom",
@@ -415,9 +1626,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3wzjn_fqelv0",
+      "lastTriggeredAt": "2026-06-02T06:54:53.057Z",
       "note": "",
       "selector": "tr:nth-of-type(12) > td:nth-of-type(2)",
-      "triggerCount": 0
+      "triggerCount": 16
     },
     {
       "category": "custom",
@@ -426,9 +1638,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3wubw_118op8n",
+      "lastTriggeredAt": "2026-06-02T06:54:53.057Z",
       "note": "",
       "selector": "tr:nth-of-type(2) > td:nth-of-type(2)",
-      "triggerCount": 0
+      "triggerCount": 16
     },
     {
       "category": "custom",
@@ -437,10 +1650,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3wgmn_1fqucg2",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-02T06:54:53.057Z",
       "note": "",
       "selector": "tr:nth-of-type(11) > td:nth-of-type(2)",
-      "triggerCount": 1
+      "triggerCount": 17
     },
     {
       "category": "custom",
@@ -449,10 +1662,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3wd6x_1ji6254",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-02T06:54:53.057Z",
       "note": "",
       "selector": "tr:nth-of-type(10) > td:nth-of-type(2)",
-      "triggerCount": 1
+      "triggerCount": 17
     },
     {
       "category": "custom",
@@ -483,10 +1696,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3vf3l_17ww8yb",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-02T06:54:53.057Z",
       "note": "",
       "selector": "tr:nth-of-type(9) > td:nth-of-type(2)",
-      "triggerCount": 1
+      "triggerCount": 17
     },
     {
       "category": "custom",
@@ -495,10 +1708,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3vbgn_xqk325",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-02T06:54:53.057Z",
       "note": "",
       "selector": "tr:nth-of-type(8) > td:nth-of-type(2)",
-      "triggerCount": 1
+      "triggerCount": 17
     },
     {
       "category": "custom",
@@ -507,10 +1720,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3v7q4_1pjdros",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-02T06:54:53.057Z",
       "note": "",
       "selector": "tr:nth-of-type(7) > td:nth-of-type(2)",
-      "triggerCount": 1
+      "triggerCount": 17
     },
     {
       "category": "custom",
@@ -519,10 +1732,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3v49g_myvlwj",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-02T06:54:53.057Z",
       "note": "",
       "selector": "tr:nth-of-type(6) > td:nth-of-type(2)",
-      "triggerCount": 1
+      "triggerCount": 17
     },
     {
       "category": "custom",
@@ -531,10 +1744,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3v0qj_qzt24q",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-02T06:54:53.057Z",
       "note": "",
       "selector": "tr:nth-of-type(5) > td:nth-of-type(2)",
-      "triggerCount": 1
+      "triggerCount": 17
     },
     {
       "category": "custom",
@@ -543,10 +1756,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3usmp_3dt93l",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
       "note": "",
       "selector": "tr:nth-of-type(49) > td:nth-of-type(9)",
-      "triggerCount": 1
+      "triggerCount": 7
     },
     {
       "category": "custom",
@@ -555,10 +1768,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3upa8_1fb59m3",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
       "note": "",
       "selector": "tr:nth-of-type(48) > td:nth-of-type(9)",
-      "triggerCount": 1
+      "triggerCount": 7
     },
     {
       "category": "custom",
@@ -567,10 +1780,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3ul2q_1mcyt6n",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
       "note": "",
       "selector": "tr:nth-of-type(47) > td:nth-of-type(9)",
-      "triggerCount": 1
+      "triggerCount": 7
     },
     {
       "category": "custom",
@@ -579,10 +1792,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3ui66_1x14ysg",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
       "note": "",
       "selector": "tr:nth-of-type(46) > td:nth-of-type(9)",
-      "triggerCount": 1
+      "triggerCount": 7
     },
     {
       "category": "custom",
@@ -591,10 +1804,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3uf3a_rxqg80",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
       "note": "",
       "selector": "tr:nth-of-type(45) > td:nth-of-type(9)",
-      "triggerCount": 1
+      "triggerCount": 7
     },
     {
       "category": "custom",
@@ -603,10 +1816,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3uacc_1rog0zc",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
       "note": "",
       "selector": "tr:nth-of-type(44) > td:nth-of-type(9)",
-      "triggerCount": 1
+      "triggerCount": 7
     },
     {
       "category": "custom",
@@ -615,10 +1828,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3u75m_f8js9v",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
       "note": "",
       "selector": "tr:nth-of-type(43) > td:nth-of-type(9)",
-      "triggerCount": 1
+      "triggerCount": 7
     },
     {
       "category": "custom",
@@ -627,10 +1840,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3u3oi_1yo72a",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
       "note": "",
       "selector": "tr:nth-of-type(42) > td:nth-of-type(9)",
-      "triggerCount": 1
+      "triggerCount": 7
     },
     {
       "category": "custom",
@@ -639,10 +1852,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3u0ar_19xwmqz",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
       "note": "",
       "selector": "tr:nth-of-type(41) > td:nth-of-type(9)",
-      "triggerCount": 1
+      "triggerCount": 7
     },
     {
       "category": "custom",
@@ -651,10 +1864,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3tsm9_19nk8jj",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
       "note": "",
       "selector": "tr:nth-of-type(40) > td:nth-of-type(9)",
-      "triggerCount": 1
+      "triggerCount": 7
     },
     {
       "category": "custom",
@@ -663,10 +1876,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3tpda_c5iy92",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
       "note": "",
       "selector": "tr:nth-of-type(39) > td:nth-of-type(9)",
-      "triggerCount": 1
+      "triggerCount": 7
     },
     {
       "category": "custom",
@@ -675,10 +1888,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3tm3n_1cpayhd",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
       "note": "",
       "selector": "tr:nth-of-type(38) > td:nth-of-type(9)",
-      "triggerCount": 1
+      "triggerCount": 7
     },
     {
       "category": "custom",
@@ -687,10 +1900,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3tja8_yk5q3q",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
       "note": "",
       "selector": "tr:nth-of-type(37) > td:nth-of-type(9)",
-      "triggerCount": 1
+      "triggerCount": 7
     },
     {
       "category": "custom",
@@ -699,10 +1912,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3tgbx_18ghju0",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
       "note": "",
       "selector": "tr:nth-of-type(36) > td:nth-of-type(9)",
-      "triggerCount": 1
+      "triggerCount": 7
     },
     {
       "category": "custom",
@@ -711,10 +1924,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3tcy7_16w2gz7",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
       "note": "",
       "selector": "tr:nth-of-type(35) > td:nth-of-type(9)",
-      "triggerCount": 1
+      "triggerCount": 7
     },
     {
       "category": "custom",
@@ -723,10 +1936,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3t8e3_1pp9sqa",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
       "note": "",
       "selector": "tr:nth-of-type(34) > td:nth-of-type(9)",
-      "triggerCount": 1
+      "triggerCount": 7
     },
     {
       "category": "custom",
@@ -735,10 +1948,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3t4ph_yvrdns",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
       "note": "",
       "selector": "tr:nth-of-type(33) > td:nth-of-type(9)",
-      "triggerCount": 1
+      "triggerCount": 7
     },
     {
       "category": "custom",
@@ -747,10 +1960,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3t1pk_zam5sq",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
       "note": "",
       "selector": "tr:nth-of-type(32) > td:nth-of-type(9)",
-      "triggerCount": 1
+      "triggerCount": 7
     },
     {
       "category": "custom",
@@ -759,10 +1972,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3scum_15ddbsx",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
       "note": "",
       "selector": "tr:nth-of-type(31) > td:nth-of-type(9)",
-      "triggerCount": 1
+      "triggerCount": 7
     },
     {
       "category": "custom",
@@ -771,10 +1984,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3s8fr_1vvej0v",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
       "note": "",
       "selector": "tr:nth-of-type(30) > td:nth-of-type(9)",
-      "triggerCount": 1
+      "triggerCount": 7
     },
     {
       "category": "custom",
@@ -783,10 +1996,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3s4vk_5c7zm9",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
       "note": "",
       "selector": "tr:nth-of-type(29) > td:nth-of-type(9)",
-      "triggerCount": 1
+      "triggerCount": 7
     },
     {
       "category": "custom",
@@ -795,10 +2008,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3s1fq_ou99e6",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
       "note": "",
       "selector": "tr:nth-of-type(28) > td:nth-of-type(9)",
-      "triggerCount": 1
+      "triggerCount": 7
     },
     {
       "category": "custom",
@@ -807,10 +2020,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3r20b_1kem2s2",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
       "note": "",
       "selector": "tr:nth-of-type(27) > td:nth-of-type(9)",
-      "triggerCount": 1
+      "triggerCount": 7
     },
     {
       "category": "custom",
@@ -819,10 +2032,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3qyc3_bk5ru6",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
       "note": "",
       "selector": "tr:nth-of-type(26) > td:nth-of-type(9)",
-      "triggerCount": 1
+      "triggerCount": 8
     },
     {
       "category": "custom",
@@ -831,10 +2044,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3qv4r_19yz2np",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
       "note": "",
       "selector": "tr:nth-of-type(25) > td:nth-of-type(9)",
-      "triggerCount": 1
+      "triggerCount": 8
     },
     {
       "category": "custom",
@@ -843,10 +2056,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3qrrc_1so9rob",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
       "note": "",
       "selector": "tr:nth-of-type(24) > td:nth-of-type(9)",
-      "triggerCount": 1
+      "triggerCount": 8
     },
     {
       "category": "custom",
@@ -855,10 +2068,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3qnz9_1kxq3qx",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
       "note": "",
       "selector": "tr:nth-of-type(23) > td:nth-of-type(9)",
-      "triggerCount": 1
+      "triggerCount": 8
     },
     {
       "category": "custom",
@@ -867,10 +2080,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3qi1z_1xko0ys",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
       "note": "",
       "selector": "tr:nth-of-type(22) > td:nth-of-type(9)",
-      "triggerCount": 1
+      "triggerCount": 8
     },
     {
       "category": "custom",
@@ -879,10 +2092,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3qdue_1tbdgel",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
       "note": "",
       "selector": "tr:nth-of-type(21) > td:nth-of-type(9)",
-      "triggerCount": 1
+      "triggerCount": 8
     },
     {
       "category": "custom",
@@ -891,10 +2104,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3qa3q_jnlx26",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
       "note": "",
       "selector": "tr:nth-of-type(20) > td:nth-of-type(9)",
-      "triggerCount": 1
+      "triggerCount": 8
     },
     {
       "category": "custom",
@@ -903,10 +2116,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3q5oc_nruhby",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
       "note": "",
       "selector": "tr:nth-of-type(19) > td:nth-of-type(9)",
-      "triggerCount": 1
+      "triggerCount": 8
     },
     {
       "category": "custom",
@@ -915,10 +2128,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3q1uw_mb04of",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
       "note": "",
       "selector": "tr:nth-of-type(18) > td:nth-of-type(9)",
-      "triggerCount": 1
+      "triggerCount": 8
     },
     {
       "category": "custom",
@@ -927,10 +2140,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3py3a_notsdw",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
       "note": "",
       "selector": "tr:nth-of-type(17) > td:nth-of-type(9)",
-      "triggerCount": 1
+      "triggerCount": 8
     },
     {
       "category": "custom",
@@ -939,10 +2152,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3pskk_1jbzcfs",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-01T11:38:14.482Z",
       "note": "",
       "selector": "tr:nth-of-type(16) > td:nth-of-type(9)",
-      "triggerCount": 1
+      "triggerCount": 8
     },
     {
       "category": "custom",
@@ -951,10 +2164,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3phde_2goc6p",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-01T11:38:25.381Z",
       "note": "",
       "selector": "tr:nth-of-type(15) > td:nth-of-type(9)",
-      "triggerCount": 1
+      "triggerCount": 9
     },
     {
       "category": "custom",
@@ -963,10 +2176,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3pdkt_1qs15q0",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-01T11:38:25.381Z",
       "note": "",
       "selector": "tr:nth-of-type(14) > td:nth-of-type(9)",
-      "triggerCount": 1
+      "triggerCount": 9
     },
     {
       "category": "custom",
@@ -975,10 +2188,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3p9ql_6ztndi",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-01T11:38:25.381Z",
       "note": "",
       "selector": "tr:nth-of-type(13) > td:nth-of-type(9)",
-      "triggerCount": 1
+      "triggerCount": 9
     },
     {
       "category": "custom",
@@ -987,10 +2200,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3p67k_8t0q2l",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-01T11:38:25.381Z",
       "note": "",
       "selector": "tr:nth-of-type(12) > td:nth-of-type(9)",
-      "triggerCount": 1
+      "triggerCount": 9
     },
     {
       "category": "custom",
@@ -999,10 +2212,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3p275_29vofw",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-01T11:38:25.381Z",
       "note": "",
       "selector": "tr:nth-of-type(11) > td:nth-of-type(9)",
-      "triggerCount": 1
+      "triggerCount": 9
     },
     {
       "category": "custom",
@@ -1011,10 +2224,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3oxh0_u5q4ne",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-01T11:38:25.381Z",
       "note": "",
       "selector": "tr:nth-of-type(10) > td:nth-of-type(9)",
-      "triggerCount": 1
+      "triggerCount": 9
     },
     {
       "category": "custom",
@@ -1023,10 +2236,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3otwu_frr219",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-01T11:38:25.381Z",
       "note": "",
       "selector": "tr:nth-of-type(9) > td:nth-of-type(9)",
-      "triggerCount": 1
+      "triggerCount": 9
     },
     {
       "category": "custom",
@@ -1035,10 +2248,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3oqe3_1jiqlym",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-01T11:38:25.381Z",
       "note": "",
       "selector": "tr:nth-of-type(8) > td:nth-of-type(9)",
-      "triggerCount": 1
+      "triggerCount": 9
     },
     {
       "category": "custom",
@@ -1047,10 +2260,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3omwb_14vcsp8",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-01T11:38:25.381Z",
       "note": "",
       "selector": "tr:nth-of-type(7) > td:nth-of-type(9)",
-      "triggerCount": 1
+      "triggerCount": 9
     },
     {
       "category": "custom",
@@ -1059,10 +2272,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3ohw6_p0357d",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-01T11:38:25.381Z",
       "note": "",
       "selector": "tr:nth-of-type(6) > td:nth-of-type(9)",
-      "triggerCount": 1
+      "triggerCount": 9
     },
     {
       "category": "custom",
@@ -1071,10 +2284,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3odcx_18z1ppz",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-01T11:38:25.381Z",
       "note": "",
       "selector": "tr:nth-of-type(5) > td:nth-of-type(9)",
-      "triggerCount": 1
+      "triggerCount": 9
     },
     {
       "category": "custom",
@@ -1083,10 +2296,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3o7gt_mldt1a",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-01T11:38:25.381Z",
       "note": "",
       "selector": "tr:nth-of-type(4) > td:nth-of-type(9)",
-      "triggerCount": 1
+      "triggerCount": 9
     },
     {
       "category": "custom",
@@ -1095,10 +2308,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3nj41_1njipi3",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-02T06:54:53.057Z",
       "note": "",
       "selector": "tr:nth-of-type(4) > td:nth-of-type(2)",
-      "triggerCount": 1
+      "triggerCount": 17
     },
     {
       "category": "custom",
@@ -1107,10 +2320,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3nbz4_ggh259",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-01T11:38:25.381Z",
       "note": "",
       "selector": "th:nth-of-type(9)",
-      "triggerCount": 1
+      "triggerCount": 10
     },
     {
       "category": "custom",
@@ -1119,10 +2332,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3n80e_1o744k0",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-01T11:38:25.381Z",
       "note": "",
       "selector": "th:nth-of-type(8)",
-      "triggerCount": 1
+      "triggerCount": 10
     },
     {
       "category": "custom",
@@ -1131,10 +2344,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3n3tk_1ozsiot",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-01T11:38:25.381Z",
       "note": "",
       "selector": "th:nth-of-type(7)",
-      "triggerCount": 1
+      "triggerCount": 10
     },
     {
       "category": "custom",
@@ -1143,10 +2356,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3mzeu_z4z5ct",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-02T06:54:53.057Z",
       "note": "",
       "selector": "th:nth-of-type(2)",
-      "triggerCount": 1
+      "triggerCount": 18
     },
     {
       "category": "custom",
@@ -1155,10 +2368,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3k3xn_17lromi",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-01T11:38:25.381Z",
       "note": "",
       "selector": "tr:nth-of-type(3) > td:nth-of-type(9)",
-      "triggerCount": 1
+      "triggerCount": 9
     },
     {
       "category": "custom",
@@ -1167,10 +2380,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3jzy4_1msy9so",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-01T11:38:25.381Z",
       "note": "",
       "selector": "tr:nth-of-type(3) > td:nth-of-type(8)",
-      "triggerCount": 1
+      "triggerCount": 9
     },
     {
       "category": "custom",
@@ -1179,10 +2392,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3jwd0_kdpngt",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-01T11:38:25.381Z",
       "note": "",
       "selector": "tr:nth-of-type(3) > td:nth-of-type(7)",
-      "triggerCount": 1
+      "triggerCount": 9
     },
     {
       "category": "custom",
@@ -1191,10 +2404,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3jshj_ev2gzc",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-02T06:54:53.057Z",
       "note": "",
       "selector": "tr:nth-of-type(3) > td:nth-of-type(2)",
-      "triggerCount": 1
+      "triggerCount": 17
     },
     {
       "category": "custom",
@@ -1203,10 +2416,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3jjwy_197yi3y",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-01T11:38:25.381Z",
       "note": "",
       "selector": "tr:nth-of-type(2) > td:nth-of-type(7)",
-      "triggerCount": 1
+      "triggerCount": 9
     },
     {
       "category": "custom",
@@ -1215,10 +2428,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3je3e_118ioz7",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-01T11:38:25.381Z",
       "note": "",
       "selector": "tr:nth-of-type(2) > td:nth-of-type(8)",
-      "triggerCount": 1
+      "triggerCount": 9
     },
     {
       "category": "custom",
@@ -1227,10 +2440,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3j9r1_1mifnzh",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-01T11:38:25.381Z",
       "note": "",
       "selector": "tr:nth-of-type(2) > td:nth-of-type(9)",
-      "triggerCount": 1
+      "triggerCount": 9
     },
     {
       "category": "custom",
@@ -1239,10 +2452,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3iym1_1cjd7ae",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-01T11:38:25.381Z",
       "note": "",
       "selector": "tr:nth-of-type(1) > td:nth-of-type(8)",
-      "triggerCount": 1
+      "triggerCount": 9
     },
     {
       "category": "custom",
@@ -1251,10 +2464,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3hsve_19m6yd4",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-01T11:38:25.381Z",
       "note": "",
       "selector": "tr:nth-of-type(1) > td:nth-of-type(7)",
-      "triggerCount": 2
+      "triggerCount": 10
     },
     {
       "category": "custom",
@@ -1263,10 +2476,10 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3hnr7_1ez85ul",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-01T11:38:25.381Z",
       "note": "",
       "selector": "tr:nth-of-type(1) > td:nth-of-type(9)",
-      "triggerCount": 2
+      "triggerCount": 10
     },
     {
       "category": "custom",
@@ -1275,24 +2488,1342 @@
       "enabled": true,
       "global": false,
       "id": "rule_mpu3hgz4_pezxo8",
-      "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+      "lastTriggeredAt": "2026-06-02T06:54:53.057Z",
       "note": "",
       "selector": "tr:nth-of-type(1) > td:nth-of-type(2)",
-      "triggerCount": 2
+      "triggerCount": 18
     }
   ],
   "profiles": {
     "vinterior.co": {
       "domain": "vinterior.co",
       "enabled": true,
-      "hiddenToday": 72,
+      "hiddenToday": 1386,
       "iframeSupport": true,
-      "lastVisitedAt": "2026-05-31T18:21:52.838Z",
-      "lifetimeHidden": 72,
+      "lastVisitedAt": "2026-06-02T06:54:53.057Z",
+      "lifetimeHidden": 1386,
       "shadowDom": true
     }
   },
   "backups": [
+    {
+      "createdAt": "2026-06-01T06:40:05.659Z",
+      "id": "backup_mpuu9xjv_15ej9or",
+      "reason": "import",
+      "state": {
+        "backups": [],
+        "profiles": {
+          "vinterior.co": {
+            "domain": "vinterior.co",
+            "enabled": true,
+            "hiddenToday": 72,
+            "iframeSupport": true,
+            "lastVisitedAt": "2026-05-31T18:21:52.838Z",
+            "lifetimeHidden": 72,
+            "shadowDom": true
+          }
+        },
+        "rules": [
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:25:34.504Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu41c14_15bjb3f",
+            "note": "",
+            "selector": "tr:nth-of-type(49) > td:nth-of-type(2)",
+            "triggerCount": 0
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:25:30.339Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu418tf_nxda65",
+            "note": "",
+            "selector": "tr:nth-of-type(48) > td:nth-of-type(2)",
+            "triggerCount": 0
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:25:24.802Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu414jm_16dfnfp",
+            "note": "",
+            "selector": "tr:nth-of-type(47) > td:nth-of-type(2)",
+            "triggerCount": 0
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:25:19.886Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu410r2_1l0fvfx",
+            "note": "",
+            "selector": "tr:nth-of-type(46) > td:nth-of-type(2)",
+            "triggerCount": 0
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:25:15.386Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu40xa2_h4a66c",
+            "note": "",
+            "selector": "tr:nth-of-type(45) > td:nth-of-type(2)",
+            "triggerCount": 0
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:25:09.045Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu40sdw_1e3uu9t",
+            "note": "",
+            "selector": "tr:nth-of-type(44) > td:nth-of-type(2)",
+            "triggerCount": 0
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:25:03.223Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu40nw7_8okva9",
+            "note": "",
+            "selector": "tr:nth-of-type(43) > td:nth-of-type(2)",
+            "triggerCount": 0
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:24:50.988Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu40egc_alvzsh",
+            "note": "",
+            "selector": "tr:nth-of-type(42) > td:nth-of-type(2)",
+            "triggerCount": 0
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:24:46.173Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu40aql_1r0gipr",
+            "note": "",
+            "selector": "tr:nth-of-type(41) > td:nth-of-type(2)",
+            "triggerCount": 0
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:24:41.465Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu4073t_1or3dqs",
+            "note": "",
+            "selector": "tr:nth-of-type(40) > td:nth-of-type(2)",
+            "triggerCount": 0
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:24:35.618Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu402le_16wp6vn",
+            "note": "",
+            "selector": "tr:nth-of-type(39) > td:nth-of-type(2)",
+            "triggerCount": 0
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:24:31.563Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3zzgr_1ay1lao",
+            "note": "",
+            "selector": "tr:nth-of-type(38) > td:nth-of-type(2)",
+            "triggerCount": 0
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:24:17.553Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3zonl_1cj3r9d",
+            "note": "",
+            "selector": "tr:nth-of-type(37) > td:nth-of-type(2)",
+            "triggerCount": 0
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:24:13.459Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3zlhv_1rbeuh1",
+            "note": "",
+            "selector": "tr:nth-of-type(36) > td:nth-of-type(2)",
+            "triggerCount": 0
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:24:08.252Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3zhh7_4glot9",
+            "note": "",
+            "selector": "tr:nth-of-type(35) > td:nth-of-type(2)",
+            "triggerCount": 0
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:24:02.822Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3zdae_29gt8g",
+            "note": "",
+            "selector": "tr:nth-of-type(34) > td:nth-of-type(2)",
+            "triggerCount": 0
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:23:58.419Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3z9w3_bve9cs",
+            "note": "",
+            "selector": "tr:nth-of-type(33) > td:nth-of-type(2)",
+            "triggerCount": 0
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:23:53.868Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3z6do_1d5q1wb",
+            "note": "",
+            "selector": "tr:nth-of-type(32) > td:nth-of-type(2)",
+            "triggerCount": 0
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:23:49.320Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3z2vc_1o2xux8",
+            "note": "",
+            "selector": "tr:nth-of-type(31) > td:nth-of-type(2)",
+            "triggerCount": 0
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:23:45.137Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3yzn5_38kqpa",
+            "note": "",
+            "selector": "tr:nth-of-type(30) > td:nth-of-type(2)",
+            "triggerCount": 0
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:23:40.071Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3yvqf_vc3i9q",
+            "note": "",
+            "selector": "tr:nth-of-type(29) > td:nth-of-type(2)",
+            "triggerCount": 0
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:23:32.637Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3ypzx_md32r6",
+            "note": "",
+            "selector": "tr:nth-of-type(28) > td:nth-of-type(2)",
+            "triggerCount": 0
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:23:27.368Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3ylxk_70yozj",
+            "note": "",
+            "selector": "tr:nth-of-type(27) > td:nth-of-type(2)",
+            "triggerCount": 0
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:23:23.254Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3yira_1q5k405",
+            "note": "",
+            "selector": "tr:nth-of-type(26) > td:nth-of-type(2)",
+            "triggerCount": 0
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:23:11.683Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3y9tv_hbk7qo",
+            "note": "",
+            "selector": "tr:nth-of-type(25) > td:nth-of-type(2)",
+            "triggerCount": 0
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:23:06.998Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3y67q_1hgjhlj",
+            "note": "",
+            "selector": "tr:nth-of-type(24) > td:nth-of-type(2)",
+            "triggerCount": 0
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:23:02.882Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3y31e_1ot57mf",
+            "note": "",
+            "selector": "tr:nth-of-type(23) > td:nth-of-type(2)",
+            "triggerCount": 0
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:22:55.180Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3xx3g_qpw1y1",
+            "note": "",
+            "selector": "tr:nth-of-type(22) > td:nth-of-type(2)",
+            "triggerCount": 0
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:22:51.438Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3xu7i_1wt0aiw",
+            "note": "",
+            "selector": "tr:nth-of-type(21) > td:nth-of-type(2)",
+            "triggerCount": 0
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:22:47.490Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3xr5u_1dpqxzm",
+            "note": "",
+            "selector": "tr:nth-of-type(20) > td:nth-of-type(2)",
+            "triggerCount": 0
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:22:43.500Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3xo30_165u3gl",
+            "note": "",
+            "selector": "tr:nth-of-type(19) > td:nth-of-type(2)",
+            "triggerCount": 0
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:22:39.644Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3xl3w_1wxazeq",
+            "note": "",
+            "selector": "tr:nth-of-type(18) > td:nth-of-type(2)",
+            "triggerCount": 0
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:22:34.313Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3xgzt_2myw14",
+            "note": "",
+            "selector": "tr:nth-of-type(17) > td:nth-of-type(2)",
+            "triggerCount": 0
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:22:30.519Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3xe2f_1tbhwrp",
+            "note": "",
+            "selector": "tr:nth-of-type(16) > td:nth-of-type(2)",
+            "triggerCount": 0
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:22:26.481Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3xay9_1pfkmj7",
+            "note": "",
+            "selector": "tr:nth-of-type(15) > td:nth-of-type(2)",
+            "triggerCount": 0
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:22:22.046Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3x7j2_vexwvn",
+            "note": "",
+            "selector": "tr:nth-of-type(14) > td:nth-of-type(2)",
+            "triggerCount": 0
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:22:16.239Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3x31q_16oxc90",
+            "note": "",
+            "selector": "tr:nth-of-type(13) > td:nth-of-type(2)",
+            "triggerCount": 0
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:22:11.699Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3wzjn_fqelv0",
+            "note": "",
+            "selector": "tr:nth-of-type(12) > td:nth-of-type(2)",
+            "triggerCount": 0
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:22:04.940Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3wubw_118op8n",
+            "note": "",
+            "selector": "tr:nth-of-type(2) > td:nth-of-type(2)",
+            "triggerCount": 0
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:21:47.183Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3wgmn_1fqucg2",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "tr:nth-of-type(11) > td:nth-of-type(2)",
+            "triggerCount": 1
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:21:42.729Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3wd6x_1ji6254",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "tr:nth-of-type(10) > td:nth-of-type(2)",
+            "triggerCount": 1
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:21:37.449Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3w949_1brf6xp",
+            "note": "",
+            "selector": "tr:nth-of-type(10) > td:nth-of-type(2)",
+            "triggerCount": 0
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:21:03.496Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3vix4_16awsn1",
+            "note": "",
+            "selector": "tr:nth-of-type(10) > td:nth-of-type(2)",
+            "triggerCount": 0
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:20:58.545Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3vf3l_17ww8yb",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "tr:nth-of-type(9) > td:nth-of-type(2)",
+            "triggerCount": 1
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:20:53.831Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3vbgn_xqk325",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "tr:nth-of-type(8) > td:nth-of-type(2)",
+            "triggerCount": 1
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:20:48.988Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3v7q4_1pjdros",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "tr:nth-of-type(7) > td:nth-of-type(2)",
+            "triggerCount": 1
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:20:44.500Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3v49g_myvlwj",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "tr:nth-of-type(6) > td:nth-of-type(2)",
+            "triggerCount": 1
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:20:39.931Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3v0qj_qzt24q",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "tr:nth-of-type(5) > td:nth-of-type(2)",
+            "triggerCount": 1
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:20:29.425Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3usmp_3dt93l",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "tr:nth-of-type(49) > td:nth-of-type(9)",
+            "triggerCount": 1
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:20:25.088Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3upa8_1fb59m3",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "tr:nth-of-type(48) > td:nth-of-type(9)",
+            "triggerCount": 1
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:20:19.634Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3ul2q_1mcyt6n",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "tr:nth-of-type(47) > td:nth-of-type(9)",
+            "triggerCount": 1
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:20:15.870Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3ui66_1x14ysg",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "tr:nth-of-type(46) > td:nth-of-type(9)",
+            "triggerCount": 1
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:20:11.878Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3uf3a_rxqg80",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "tr:nth-of-type(45) > td:nth-of-type(9)",
+            "triggerCount": 1
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:20:05.724Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3uacc_1rog0zc",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "tr:nth-of-type(44) > td:nth-of-type(9)",
+            "triggerCount": 1
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:20:01.594Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3u75m_f8js9v",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "tr:nth-of-type(43) > td:nth-of-type(9)",
+            "triggerCount": 1
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:19:57.090Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3u3oi_1yo72a",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "tr:nth-of-type(42) > td:nth-of-type(9)",
+            "triggerCount": 1
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:19:52.707Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3u0ar_19xwmqz",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "tr:nth-of-type(41) > td:nth-of-type(9)",
+            "triggerCount": 1
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:19:42.753Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3tsm9_19nk8jj",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "tr:nth-of-type(40) > td:nth-of-type(9)",
+            "triggerCount": 1
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:19:38.542Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3tpda_c5iy92",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "tr:nth-of-type(39) > td:nth-of-type(9)",
+            "triggerCount": 1
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:19:34.307Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3tm3n_1cpayhd",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "tr:nth-of-type(38) > td:nth-of-type(9)",
+            "triggerCount": 1
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:19:30.656Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3tja8_yk5q3q",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "tr:nth-of-type(37) > td:nth-of-type(9)",
+            "triggerCount": 1
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:19:26.829Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3tgbx_18ghju0",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "tr:nth-of-type(36) > td:nth-of-type(9)",
+            "triggerCount": 1
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:19:22.447Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3tcy7_16w2gz7",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "tr:nth-of-type(35) > td:nth-of-type(9)",
+            "triggerCount": 1
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:19:16.539Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3t8e3_1pp9sqa",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "tr:nth-of-type(34) > td:nth-of-type(9)",
+            "triggerCount": 1
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:19:11.765Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3t4ph_yvrdns",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "tr:nth-of-type(33) > td:nth-of-type(9)",
+            "triggerCount": 1
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:19:07.880Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3t1pk_zam5sq",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "tr:nth-of-type(32) > td:nth-of-type(9)",
+            "triggerCount": 1
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:18:35.662Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3scum_15ddbsx",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "tr:nth-of-type(31) > td:nth-of-type(9)",
+            "triggerCount": 1
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:18:29.943Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3s8fr_1vvej0v",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "tr:nth-of-type(30) > td:nth-of-type(9)",
+            "triggerCount": 1
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:18:25.329Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3s4vk_5c7zm9",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "tr:nth-of-type(29) > td:nth-of-type(9)",
+            "triggerCount": 1
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:18:20.870Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3s1fq_ou99e6",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "tr:nth-of-type(28) > td:nth-of-type(9)",
+            "triggerCount": 1
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:17:34.955Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3r20b_1kem2s2",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "tr:nth-of-type(27) > td:nth-of-type(9)",
+            "triggerCount": 1
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:17:30.195Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3qyc3_bk5ru6",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "tr:nth-of-type(26) > td:nth-of-type(9)",
+            "triggerCount": 1
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:17:26.043Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3qv4r_19yz2np",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "tr:nth-of-type(25) > td:nth-of-type(9)",
+            "triggerCount": 1
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:17:21.672Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3qrrc_1so9rob",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "tr:nth-of-type(24) > td:nth-of-type(9)",
+            "triggerCount": 1
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:17:16.773Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3qnz9_1kxq3qx",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "tr:nth-of-type(23) > td:nth-of-type(9)",
+            "triggerCount": 1
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:17:09.095Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3qi1z_1xko0ys",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "tr:nth-of-type(22) > td:nth-of-type(9)",
+            "triggerCount": 1
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:17:03.638Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3qdue_1tbdgel",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "tr:nth-of-type(21) > td:nth-of-type(9)",
+            "triggerCount": 1
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:16:58.790Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3qa3q_jnlx26",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "tr:nth-of-type(20) > td:nth-of-type(9)",
+            "triggerCount": 1
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:16:53.052Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3q5oc_nruhby",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "tr:nth-of-type(19) > td:nth-of-type(9)",
+            "triggerCount": 1
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:16:48.104Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3q1uw_mb04of",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "tr:nth-of-type(18) > td:nth-of-type(9)",
+            "triggerCount": 1
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:16:43.222Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3py3a_notsdw",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "tr:nth-of-type(17) > td:nth-of-type(9)",
+            "triggerCount": 1
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:16:36.068Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3pskk_1jbzcfs",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "tr:nth-of-type(16) > td:nth-of-type(9)",
+            "triggerCount": 1
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:16:21.554Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3phde_2goc6p",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "tr:nth-of-type(15) > td:nth-of-type(9)",
+            "triggerCount": 1
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:16:16.637Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3pdkt_1qs15q0",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "tr:nth-of-type(14) > td:nth-of-type(9)",
+            "triggerCount": 1
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:16:11.661Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3p9ql_6ztndi",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "tr:nth-of-type(13) > td:nth-of-type(9)",
+            "triggerCount": 1
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:16:07.088Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3p67k_8t0q2l",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "tr:nth-of-type(12) > td:nth-of-type(9)",
+            "triggerCount": 1
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:16:01.889Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3p275_29vofw",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "tr:nth-of-type(11) > td:nth-of-type(9)",
+            "triggerCount": 1
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:15:55.764Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3oxh0_u5q4ne",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "tr:nth-of-type(10) > td:nth-of-type(9)",
+            "triggerCount": 1
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:15:51.150Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3otwu_frr219",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "tr:nth-of-type(9) > td:nth-of-type(9)",
+            "triggerCount": 1
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:15:46.587Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3oqe3_1jiqlym",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "tr:nth-of-type(8) > td:nth-of-type(9)",
+            "triggerCount": 1
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:15:42.059Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3omwb_14vcsp8",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "tr:nth-of-type(7) > td:nth-of-type(9)",
+            "triggerCount": 1
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:15:35.574Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3ohw6_p0357d",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "tr:nth-of-type(6) > td:nth-of-type(9)",
+            "triggerCount": 1
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:15:29.697Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3odcx_18z1ppz",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "tr:nth-of-type(5) > td:nth-of-type(9)",
+            "triggerCount": 1
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:15:22.061Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3o7gt_mldt1a",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "tr:nth-of-type(4) > td:nth-of-type(9)",
+            "triggerCount": 1
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:14:50.497Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3nj41_1njipi3",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "tr:nth-of-type(4) > td:nth-of-type(2)",
+            "triggerCount": 1
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:14:41.248Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3nbz4_ggh259",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "th:nth-of-type(9)",
+            "triggerCount": 1
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:14:36.110Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3n80e_1o744k0",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "th:nth-of-type(8)",
+            "triggerCount": 1
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:14:30.680Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3n3tk_1ozsiot",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "th:nth-of-type(7)",
+            "triggerCount": 1
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:14:24.966Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3mzeu_z4z5ct",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "th:nth-of-type(2)",
+            "triggerCount": 1
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:12:10.859Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3k3xn_17lromi",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "tr:nth-of-type(3) > td:nth-of-type(9)",
+            "triggerCount": 1
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:12:05.692Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3jzy4_1msy9so",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "tr:nth-of-type(3) > td:nth-of-type(8)",
+            "triggerCount": 1
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:12:01.044Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3jwd0_kdpngt",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "tr:nth-of-type(3) > td:nth-of-type(7)",
+            "triggerCount": 1
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:11:56.023Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3jshj_ev2gzc",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "tr:nth-of-type(3) > td:nth-of-type(2)",
+            "triggerCount": 1
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:11:44.914Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3jjwy_197yi3y",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "tr:nth-of-type(2) > td:nth-of-type(7)",
+            "triggerCount": 1
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:11:37.370Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3je3e_118ioz7",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "tr:nth-of-type(2) > td:nth-of-type(8)",
+            "triggerCount": 1
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:11:31.742Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3j9r1_1mifnzh",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "tr:nth-of-type(2) > td:nth-of-type(9)",
+            "triggerCount": 1
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:11:17.305Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3iym1_1cjd7ae",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "tr:nth-of-type(1) > td:nth-of-type(8)",
+            "triggerCount": 1
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:10:23.210Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3hsve_19m6yd4",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "tr:nth-of-type(1) > td:nth-of-type(7)",
+            "triggerCount": 2
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:10:16.579Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3hnr7_1ez85ul",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "tr:nth-of-type(1) > td:nth-of-type(9)",
+            "triggerCount": 2
+          },
+          {
+            "category": "custom",
+            "createdAt": "2026-05-31T18:10:07.792Z",
+            "domain": "vinterior.co",
+            "enabled": true,
+            "global": false,
+            "id": "rule_mpu3hgz4_pezxo8",
+            "lastTriggeredAt": "2026-05-31T18:21:52.838Z",
+            "note": "",
+            "selector": "tr:nth-of-type(1) > td:nth-of-type(2)",
+            "triggerCount": 2
+          }
+        ],
+        "schemaVersion": 1,
+        "settings": {
+          "autoBackup": true,
+          "developerMode": false,
+          "enabled": true,
+          "highContrast": false,
+          "iframeSupport": true,
+          "selectorMode": "balanced",
+          "shadowDom": true,
+          "theme": "dark"
+        },
+        "stats": {
+          "domainsManaged": 1,
+          "hiddenOnPage": 0,
+          "lifetimeHidden": 72,
+          "rulesTriggeredToday": 0,
+          "totalRules": 110
+        }
+      }
+    },
     {
       "createdAt": "2026-05-31T18:25:54.820Z",
       "id": "backup_mpu41rpg_yg7aoo",
@@ -2814,10 +5345,10 @@
     "highContrast": false
   },
   "stats": {
-    "totalRules": 110,
+    "totalRules": 208,
     "domainsManaged": 1,
-    "lifetimeHidden": 72,
+    "lifetimeHidden": 1386,
     "hiddenOnPage": 0,
-    "rulesTriggeredToday": 69
+    "rulesTriggeredToday": 21
   }
 }
